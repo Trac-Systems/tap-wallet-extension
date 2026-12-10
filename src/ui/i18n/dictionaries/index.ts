@@ -4,6 +4,7 @@ import {esES} from './es-ES';
 import {ptBR} from './pt-BR';
 import {zhCN} from './zh-CN';
 import {frFR} from './fr-FR'
+import {ruRU} from './ru-RU';
 import type {Language, TranslationDictionary} from '../types';
 
 
@@ -14,4 +15,5 @@ export const dictionaries: Record<Language, TranslationDictionary> = {
   'es-ES': esES,
   'de-DE': deDE,
   'fr-FR': frFR,
+  'ru-RU': ruRU,
 };

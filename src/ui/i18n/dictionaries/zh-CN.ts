@@ -55,6 +55,7 @@ export const zhCN: TranslationDictionary = {
   'language.es-ES': '西班牙语 (ES)',
   'language.de-DE': '德语 (DE)',
   'language.fr-FR': '法语 (FR)',
+  'language.ru-RU': '俄语 (RU)',
 
   'account.changed': '账户已切换',
   'account.create': '创建账户',

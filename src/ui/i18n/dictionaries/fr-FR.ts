@@ -57,6 +57,7 @@ export const frFR: TranslationDictionary = {
   'language.es-ES': 'Espagnol (ES)',
   'language.de-DE': 'Allemand (DE)',
   'language.fr-FR': 'Français (FR)',
+  'language.ru-RU': 'Russe (RU)',
 
   'account.changed': 'Compte modifié',
   'account.create': 'Créer un compte',

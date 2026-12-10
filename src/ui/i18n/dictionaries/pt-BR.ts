@@ -57,6 +57,7 @@ export const ptBR: TranslationDictionary = {
   'language.es-ES': 'Espanhol (ES)',
   'language.de-DE': 'Alemão (DE)',
   'language.fr-FR': 'Francês (FR)',
+  'language.ru-RU': 'Russo (RU)',
 
   'account.changed': 'Conta alterada',
   'account.create': 'Criar conta',

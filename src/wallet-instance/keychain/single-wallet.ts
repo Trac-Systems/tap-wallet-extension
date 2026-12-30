@@ -23,7 +23,7 @@ export class SingleWallet {
     }
   }
 
-  async initializeWallet(options: any) {
+  initializeWallet(options: any) {
     if (!isEmpty(options.privateKeys)) {
       for (const key of options.privateKeys) {
         const account = this.generateKeyPair(key);
@@ -66,7 +66,11 @@ export class SingleWallet {
 
   private fromHex(key: string): ECPairInterface {
     try {
-      const privateKeyBuffer = Buffer.from(key, 'hex');
+      const normalized = key.replace(/^0x/i, '');
+      if (!/^[0-9a-fA-F]{64}$/.test(normalized)) {
+        throw new Error('Invalid hexadecimal length');
+      }
+      const privateKeyBuffer = Buffer.from(normalized, 'hex');
       return ECPair.fromPrivateKey(privateKeyBuffer);
     } catch {
       throw new Error('Invalid Hexadecimal format');
